@@ -1,0 +1,7 @@
+{
+  "name": "TrendVanguard 2025",
+  "description": "An interactive high-fashion and lifestyle trend discovery platform powered by Gemini AI, showcasing 10 defining aesthetics of 2025.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
